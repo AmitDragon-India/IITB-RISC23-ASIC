@@ -1,0 +1,9 @@
+test	status
+tb_addfam_test	PASS
+tb_branch_test	PASS
+tb_branches_test	PASS
+tb_cpu_top	PASS
+tb_cpu_top_2	PASS
+tb_loaduse_test	PASS
+tb_lwsw_test	PASS
+tb_nand_test	PASS

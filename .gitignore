@@ -1,0 +1,22 @@
+# Generated implementation and verification runs
+/results/
+/runs/
+/openlane/risc23_soc/runs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor and temporary files
+.vscode/
+*.swp
+*.bak
+*~
+
+# Simulation outputs
+*.vcd
+*.fst
+*.vvp
+
+# Local environment
+.env

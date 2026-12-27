@@ -1,0 +1,7 @@
+test	status
+tb_sram_macro	PASS
+tb_sram_capture	PASS
+tb_dual_sram_ordering	PASS
+tb_boot_subsystem	PASS
+tb_qspi_controller	PASS
+tb_risc23_soc	PASS

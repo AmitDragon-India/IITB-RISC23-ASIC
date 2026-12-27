@@ -1,0 +1,25 @@
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2099_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2098_.Y
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2098_.B
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2098_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2097_.X
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2097_.B
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2097_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2096_.Y
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2096_.B
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2096_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2095_.Y
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2095_.D
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2095_.C
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2095_.B
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2095_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2094_.X
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2094_.B_N
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2094_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2093_.X
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2093_.B_N
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved equivalence of partition risc23_soc._2093_.A
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] Successfully proved designs equivalent
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:58:10 (3490)
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] summary: Elapsed process time [H:MM:SS (secs)]: 0:08:49 (529)
+EQY 16:54:07 [/home/amit41/Amit/IITB_RISC23_GOLDEN/results/lec/golden_v5/synth_vs_final/eqy_work] DONE (PASS, rc=0)

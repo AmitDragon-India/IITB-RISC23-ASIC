@@ -1,0 +1,15 @@
+test	status
+tb_addfam_test	PASS
+tb_boot_subsystem	PASS
+tb_branch_test	PASS
+tb_branches_test	PASS
+tb_cpu_top	PASS
+tb_cpu_top_2	PASS
+tb_dual_sram_ordering	PASS
+tb_loaduse_test	PASS
+tb_lwsw_test	PASS
+tb_nand_test	PASS
+tb_qspi_controller	PASS
+tb_risc23_soc	PASS
+tb_sram_capture	PASS
+tb_sram_macro	PASS

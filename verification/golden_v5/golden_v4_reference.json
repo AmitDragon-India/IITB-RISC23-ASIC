@@ -1,0 +1,50 @@
+{
+  "run_tag": "golden_v4",
+  "verified_synthesis_tag": "golden_v4",
+  "status": "PASS",
+  "functional_tests_passed": 14,
+  "rtl_to_synthesis_partitions": 7285,
+  "synthesis_to_final_partitions": 11486,
+  "total_lec_partitions": 18771,
+  "timing": {
+    "RC_min": {
+      "setup_slack_ns": 3.37,
+      "hold_slack_ns": 0.16,
+      "WNS": 0.0,
+      "TNS": 0.0
+    },
+    "RC_max": {
+      "setup_slack_ns": 2.75,
+      "hold_slack_ns": 0.16,
+      "WNS": 0.0,
+      "TNS": 0.0
+    },
+    "RC_nom": {
+      "setup_slack_ns": 3.2,
+      "hold_slack_ns": 0.16,
+      "WNS": 0.0,
+      "TNS": 0.0
+    },
+    "TT": {
+      "setup_slack_ns": 5.46,
+      "hold_slack_ns": 0.31,
+      "WNS": 0.0,
+      "TNS": 0.0
+    }
+  },
+  "lvs_errors": 0,
+  "antenna_violations": 0,
+  "eco_routing_drc_markers": 0,
+  "hierarchical_drc_markers": 0,
+  "pdn_connectivity": "PASS",
+  "synthesis_sha256": "86604589f13308a47e59aefec4ce174d20bbff9b8d79593113a2f999fbbb3ace",
+  "final_netlist_sha256": "d0bb2db1daad14835ed57520ef926736fe353656ce7cf44c9f047702bd9e266c",
+  "gds_sha256": "36cea45d9dc7ce29bfc81dba11629ec9cd438d0c8d105c2939ec64eabda6627f",
+  "verification_scope": {
+    "lec": "Two SRAM macros abstracted at interfaces",
+    "drc": "Hierarchical verification with SRAM abstracts",
+    "lvs": "LEF-based extraction",
+    "pdn": "Connectivity only; not IR-drop signoff",
+    "sta": "Reported slack at log precision"
+  }
+}

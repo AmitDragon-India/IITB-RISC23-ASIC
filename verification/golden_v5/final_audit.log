@@ -1,0 +1,85 @@
+
+microns:  970.000 x 650.000  (-5.000, -5.000), ( 965.000,  645.000)  630499.938
+lambda:   97000.00 x 65000.00  (-500.00, -500.00), ( 96500.00,  64500.00)  6304999936.00
+internal: 194000 x 130000  ( -1000, -1000 ), ( 193000,  129000)  25220000000
+DRC style is now "drc(full)"
+===== HIERARCHICAL GDS DRC RESULTS =====
+Loading DRC CIF style.
+No errors found.
+TOTAL DRC MARKERS: 0
+===== DRC COMPLETED =====
+===== HIERARCHICAL DRC PASSED =====
+===== CHECKPOINT CONTINUITY AUDIT =====
+01_rtl_vs_prefsm -> 02_fsm: PASS
+02_fsm -> 03_pretechmap: PASS
+03_pretechmap -> 04_techmap: PASS
+04_techmap -> 05_abc_fast: PASS
+05_abc_fast -> 06_before_dfflibmap: PASS
+06_before_dfflibmap -> 07_dfflibmap: PASS
+07_dfflibmap -> 08_final_mapped: PASS
+08_final_mapped -> 09_synthesis_endpoint: PASS
+07_dfflibmap -> 08_final_mapped: Normalized continuity PASS
+08_final_mapped -> 09_synthesis_endpoint: Normalized continuity PASS
+
+===== FINAL PARTITION AUDIT =====
+01_rtl_vs_prefsm            3258 PASS
+02_fsm                      3227 PASS
+03_pretechmap                484 PASS
+04_techmap                   311 PASS
+05_abc_fast                    1 PASS
+06_before_dfflibmap            1 PASS
+07_dfflibmap                   1 PASS
+08_final_mapped                1 PASS
+09_synthesis_endpoint          1 PASS
+
+Total verified partitions: 7285
+Verified checkpoints: 9
+===== ALL RTL-TO-SYNTHESIS CHECKPOINTS PASSED =====
+===== PARTITION STATUS SUMMARY =====
+Total partitions: 11486
+PASS: 11486
+===== ALL PARTITIONS PROVEN =====
+===== FORMAL ENDPOINT CONTINUITY =====
+Verified synthesis -> physical synthesis: PASS
+Checkpoint replay -> physical synthesis: PASS
+Verified ECO -> signoff netlist: PASS
+
+===== FUNCTIONAL REGRESSION AUDIT =====
+Functional tests: 14/14 PASS
+
+===== RTL-TO-SYNTHESIS LEC AUDIT =====
+
+===== SYNTHESIS-TO-FINAL LEC AUDIT =====
+Synthesis-to-final partitions: 11486 PASS
+
+===== POST-ROUTE TIMING AUDIT =====
+RC_min   Setup=3.37 ns Hold=0.16 ns PASS
+RC_max   Setup=2.75 ns Hold=0.16 ns PASS
+RC_nom   Setup=3.20 ns Hold=0.16 ns PASS
+TT       Setup=5.46 ns Hold=0.31 ns PASS
+
+===== LVS AUDIT =====
+LVS errors: 0
+
+===== ANTENNA AUDIT =====
+Antenna violations: 0
+
+===== ECO ROUTING DRC AUDIT =====
+ECO routing DRC: 0
+
+===== HIERARCHICAL DRC AUDIT =====
+Hierarchical DRC markers: 0
+
+===== PDN CONNECTIVITY AUDIT =====
+VPWR: CONNECTED
+VGND: CONNECTED
+
+===== GDSII ARTIFACT AUDIT =====
+Summary: /home/amit41/Amit/IITB_RISC23_GOLDEN/results/summary/golden_v5.json
+
+===== COMPLETE GOLDEN FLOW AUDIT PASSED =====
+========================================
+GOLDEN FLOW COMPLETED SUCCESSFULLY
+Finished: Sun Dec 27 17:31:53 IST 2026
+Runtime: 7567 seconds
+========================================

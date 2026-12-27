@@ -1,0 +1,58 @@
+{
+  "01_before_fsm": {
+    "insert_at": 277,
+    "commands": [
+      "write_rtlil /replay/stages/01_before_fsm.il\n",
+      "exit 0\n"
+    ]
+  },
+  "02_after_fsm": {
+    "insert_at": 278,
+    "commands": [
+      "write_rtlil /replay/stages/02_after_fsm.il\n",
+      "exit 0\n"
+    ]
+  },
+  "02b_before_techmap": {
+    "insert_at": 290,
+    "commands": [
+      "write_rtlil /replay/stages/02b_before_techmap.il\n",
+      "exit 0\n"
+    ]
+  },
+  "03_after_techmap": {
+    "insert_at": 291,
+    "commands": [
+      "write_rtlil /replay/stages/03_after_techmap.il\n",
+      "exit 0\n"
+    ]
+  },
+  "04_after_abc_fast": {
+    "insert_at": 293,
+    "commands": [
+      "write_rtlil /replay/stages/04_after_abc_fast.il\n",
+      "exit 0\n"
+    ]
+  },
+  "05_before_dfflibmap": {
+    "insert_at": 345,
+    "commands": [
+      "write_rtlil /replay/stages/05_before_dfflibmap.il\n",
+      "exit 0\n"
+    ]
+  },
+  "06_after_dfflibmap": {
+    "insert_at": 346,
+    "commands": [
+      "write_rtlil /replay/stages/06_after_dfflibmap.il\n",
+      "exit 0\n"
+    ]
+  },
+  "07_final_mapped": {
+    "insert_at": 408,
+    "commands": [
+      "write_rtlil /replay/stages/07_final_mapped.il\n",
+      "exit 0\n"
+    ]
+  }
+}

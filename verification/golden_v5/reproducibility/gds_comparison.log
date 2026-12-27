@@ -1,0 +1,9 @@
+File: /home/amit41/Amit/IITB_RISC23_GOLDEN/openlane/risc23_soc/runs/golden_v4_signoff/results/signoff/risc23_soc.gds
+Records: 2496047
+Timestamp records: 303
+Normalized SHA256: 7665c7869432c799f4e8c2b484db46beefa40608c27befc14b4a0e63f328c2f9
+File: artifacts/golden_v5/final/risc23_soc.gds
+Records: 2496047
+Timestamp records: 303
+Normalized SHA256: 7665c7869432c799f4e8c2b484db46beefa40608c27befc14b4a0e63f328c2f9
+PASS: Normalized GDSII files are identical
